@@ -1,6 +1,6 @@
 terraform {
 	backend "s3" {
-		bucket  = "mybucketjuly23"
+		bucket  = "rambucket2204"
 		key     = "dev/terraform.tfstate"
 		region  = "ap-south-1"
 		encrypt = true
